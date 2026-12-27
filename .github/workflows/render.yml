@@ -1,0 +1,37 @@
+name: Render Twin Village
+on: { workflow_dispatch: {} }
+jobs:
+  gerbang:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node check.mjs
+  frame:
+    needs: gerbang
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, matrix: { bagian: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node render.mjs frames "$(( ${{ matrix.bagian }} * 148 ))-$(( ${{ matrix.bagian }} * 148 + 147 ))"
+      - uses: actions/upload-artifact@v4
+        with: { name: "frame-${{ matrix.bagian }}", path: frames, retention-days: 3, compression-level: 0 }
+  gabung:
+    needs: frame
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "frame-*", path: frames, merge-multiple: true }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && pip install numpy
+      - run: bash finish.sh
+      - uses: actions/upload-artifact@v4
+        with: { name: twin-village-mp4, path: out }

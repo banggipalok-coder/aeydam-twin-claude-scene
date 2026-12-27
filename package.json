@@ -1,0 +1,1 @@
+{"name":"twin-village","version":"1.0.0","private":true,"type":"module","scripts":{"cek":"node check.mjs","render":"node render.mjs frames 0-1775"},"dependencies":{"playwright":"1.63.0"}}

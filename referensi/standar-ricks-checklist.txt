@@ -1,0 +1,70 @@
+STANDAR KUALITAS RICKS CLIPS - hasil analisa Muse atas 3 video top terpopuler Ricks Clips (2026-12-26)
+Video dianalisa: 1) kantor Jepang / banishment room 60,6 dtk, 2) rel kereta / bos ungu 65,2 dtk, 3) seismoskop naga-kodok kekaisaran 64,9 dtk. Semua 9:16, 30fps, audio mean -16,8 dB, peak -2,1 dB.
+
+YANG MEMBUATNYA BAGUS
+1. Satu lokasi utama yang hidup dan konsisten (kantor, rel gurun, istana), bukan ganti latar tiap kalimat. Kamera mengelilingi lokasi yang sama dari banyak sudut: close-up benda, aerial, low angle, dolly, POV jendela/pintu.
+2. Latar 3D kaya properti kecil yang bercerita: jam dinding, foto keluarga, papan nama KEN, maneki-neko, bendera, karpet pola, lilin, rel dan bantalan detail. Tidak ada dinding/area kosong.
+3. Pencahayaan berubah mengikuti suasana: siang terang, senja oranye, malam biru dengan lampu hangat. Bayangan lembut, warna jenuh tapi harmonis.
+4. Karakter 2D kepala besar, badan trapezoid berkostum sesuai peran/era, lengan-kaki garis tipis berengsel. Ekspresi berubah tiap beat: kaget, malu, marah sampai wajah ungu beruap, tertawa, sedih. Pose tangan aktif menunjuk/memegang/menyeret, kaki menapak.
+5. Benda hero 3D detail (seismoskop naga emas, kereta, jam) ditampilkan close-up megah, jadi bintang scene.
+6. Pacing: scene 2-4 detik, cut mengikuti kata kunci voiceover, tidak ada scene diam lebih dari 4 detik. Hook 3 detik pertama langsung benda/aksi aneh, bukan intro.
+7. Subtitle kecil putih bold outline hitam di bawah tengah, 1-3 kata per tampil, sinkron kata. Tidak menimpa wajah/torso, tidak besar.
+8. Sound effect dan backsound mengikuti konten: suasana kantor, rel kereta clack, istana, malam, gempa. Musik berubah mengikuti emosi scene (lucu, tegang, sedih, megah), volume di bawah narator, SFX tepat di aksi (jatuh, tertawa, pintu, bola logam).
+9. Cerita satu konflik manusia: dipermalukan lalu terbukti benar / bos marah / pegawai dibuang. Emosi dulu, fakta menyusul. Penutup punchline, bukan ringkasan textbook.
+10. Kerumunan dan skala: pasukan/kota/rel panjang dibuat masif untuk rasa megah, karakter utama kecil di depannya.
+
+DI MANA VIDEO KITA MENURUN
+- Latar berganti-ganti dan sebagian kosong/polos, properti kecil bercerita kurang.
+- Karakter kadang kaku, ekspresi dan pose tangan kurang berubah tiap beat.
+- Kamera kurang variasi sudut dalam satu lokasi, lebih sering shot datar.
+- Subtitle kita lebih besar (Anton 64) dan watermark menyatu; Ricks kecil dan bersih.
+- SFX/backsound belum selalu mengikuti emosi scene, kadang generik.
+- Hook kadang kalimat fakta, bukan aksi/benda aneh di 3 detik pertama.
+- Durasi kita dinaikkan ke 75-85 dtk; Ricks 60-65 dtk padat. Lebih panjang hanya boleh kalau scene tetap 2-4 dtk dan tidak ada pengulangan visual.
+
+CHECKLIST WAJIB TIAP VIDEO BERIKUTNYA
+[ ] Satu lokasi utama konsisten, minimal 8 sudut kamera berbeda di lokasi itu.
+[ ] Setiap scene ada properti kecil bercerita, tidak ada area kosong polos.
+[ ] Pencahayaan berubah siang/senja/malam mengikuti suasana, bayangan lembut.
+[ ] Ekspresi wajah berubah tiap beat emosi, pose tangan aktif, kaki menapak tanpa meluncur.
+[ ] Satu benda hero 3D detail, close-up megah minimal 2 kali.
+[ ] Scene 2-4 detik, cut di kata kunci, hook aksi/benda aneh dalam 3 detik pertama.
+[ ] Subtitle 1-3 kata per tampil, sinkron kata, tidak menimpa wajah/torso.
+[ ] SFX tepat di aksi, backsound mengikuti emosi scene dan topik, di bawah narator, mean sekitar -17 dB peak -2 dB.
+[ ] Satu konflik emosi manusia, penutup punchline + banner follow.
+[ ] Skala megah minimal 1 shot: kerumunan/kota/bangunan raksasa, karakter kecil di depan.
+[ ] Kalau ada scene di bawah standar ini, perbaiki dulu sebelum diserahkan.
+ANALISA CLAUDE (2026-12-26) - digabung ke standar
+Inti penurunan kualitas: tokoh kita berdiri menjelaskan, tokoh Ricks mengalami cerita.
+5 perbaikan terbesar: 1) tokoh punya tujuan/lawan/akibat, narator jadi pelaku bukan pemandu; 2) tiap shot ada perubahan ukuran gambar dan isi; 3) sambungkan scene whip pan/menembus objek/dissolve, potongan keras hanya kejutan (Ricks 0-3, kita hampir semua); 4) musik turun ~5 dB (Ricks 17 dB di bawah suara, kita 11-13), SFX ruang, musik berubah mengikuti nasib tokoh; 5) pangkas ekor penutup (kita 4,7-7,1 dtk tanpa narasi, Ricks <0,5 dtk).
+Angka Ricks: pergantian gambar tiap 1,8-2,2 dtk, kamera diam 4-13%, subtitle 1,3 kata 0,3 dtk, loudness -14 LUFS, suara 17 dB di atas musik.
+Mesin cerita: diremehkan-diusir-diperingatkan-ditertawakan-terbukti benar; keputusan tampak bodoh-dihina-cuaca membuktikan; penonton jadi tokoh lewat kata kamu.
+Objek kunci muncul berulang artinya berubah; bukti visual pola banding (jari-koin-kertas); penjelasan ilmiah belakangan setelah penonton peduli; properti bercerita; konsep abstrak jadi benda; warna suasana berubah.
+Kamera: dorong pelan, memutar objek, naik skala, terbang tanpa putus, makro bukti, dari atas, mata tokoh. Transisi whip pan 0,4 dtk, dissolve 0,3-0,5, menembus objek.
+Pacing: aksi/lelucon 0,5-1,5 dtk, info 1,5-2,5, bukti/tegang 3-5 isi berubah; ritme bergelombang.
+Suara: bunyi mengikuti kontak tepat frame sentuh; whip pan berdesir; bahan menentukan frekuensi; nada rendah hanya bahaya; lelucon diberi ruang setelah kata; musik turun saat bukti. Satu tema musik per video, lapisan berubah. Hampir mono.
+Hook: frame pertama tangan+benda+risiko, suara detik 0, 3 ukuran gambar dalam 3 dtk, akibat disebut maks detik 4,5. Penutup berhenti di puncak, banner follow sebagai benda dalam scene bergerak, selesai maks 0,5 dtk setelah kata terakhir.
+Kelemahan kita per video dicatat Claude (Borobudur rumput sama tokoh kecil, Komodo siang semua, Krakatau globe berulang, Jakarta frontal, Lapindo tanah kosong, Ijen garis memudar, Toba pose berdiri, Coelacanth air kosong).
+Checklist final Claude dipakai sebagai gerbang kode: cerita satu kalimat, narator pelaku min 60% shot, objek kunci min 3x, papan angka maks 2, min 5 set 3 suasana, tiga lapis kedalaman, tokoh 25-60% layar, dua tokoh sejajar maks 2 shot, aksi seluruh badan min 60%, kamera berubah ukuran min 70% shot, potongan keras maks 5, whip pan 5-8, ekspresi min 8, subtitle maks 2 kata, SFX 35-50 min 70% kontak, musik 11 dB di bawah narator di mix (pengali 0,28), hasil -14 LUFS peak -2 dBTP, hook frame 0 aksi, perubahan gambar 27-33x, narasi 155-170 kata/menit, banner maks 2,5 dtk, selesai maks 15 frame setelah kata terakhir, check.mjs dan audio.py menolak pelanggaran.
+Catatan durasi: checklist Claude untuk 55-60 dtk; Adam minta durasi dinaikkan 75-85 dtk, jadi jumlah shot diskalakan, pacing per shot tetap.
+
+TEKNIK RENDER REALISTIS (Adam 2026-12-27, wajib di prompt Claude berikutnya):
+01 Procedural Noise
+02 Bump Mapping
+03 Roughness Map
+04 Ambient Occlusion
+05 Directional Shadow
+06 Subsurface Scattering
+07 Planar Reflection
+08 Fresnel Rim
+09 Distance Fog
+10 Emissive Bloom
+11 ACES Tone Mapping
+Terapkan semuanya supaya latar 3D terasa realistis dan hidup, selama tidak membuat render berat atau karakter 2D tenggelam.
+
+WATERMARK (Adam 2026-12-27, tetap dan konsisten di semua video):
+Watermark @aeydmotion kecil transparan satu saja, posisinya SELALU tengah bawah, tepat di atas subtitle. Bukan kanan atas, bukan berpindah-pindah. Alasan: mata penonton ada di subtitle, aman dari tombol kanan TikTok dan caption bawah.
+
+KOREKSI WATERMARK (Adam 2026-12-27): watermark @aeydmotion kecil transparan satu saja, posisinya SELALU tengah bawah, tepat DI BAWAH subtitle. Ini menggantikan aturan di atas subtitle.
+
+REALISTIS SESUAI SITUASI (Adam 2026-12-27): teknik render diterapkan mengikuti scene. Genangan dan pantulan basah hanya kalau hujan/basah, tidak semua video harus ada genangannya. Intinya realistis, bukan template.
